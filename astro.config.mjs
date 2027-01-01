@@ -9,6 +9,7 @@ export default defineConfig({
     mdx(),
     sitemap({
       customPages: [
+        'https://nosproject.org/case-study/case-study.pdf',
         'https://nosproject.org/human-question/technical-demystification/',
         'https://nosproject.org/human-question/economics-labor-industry/',
         'https://nosproject.org/human-question/geopolitics-national-security/',

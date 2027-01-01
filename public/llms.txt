@@ -23,7 +23,9 @@
 
 ## Case Study
 
-- [Case Study](https://nosproject.org/case-study/): A concrete, real-world examination of AI deployment and its consequences.
+- [When the Tenant Becomes the Landlord (full text, HTML)](https://nosproject.org/case-study/): Graduate strategy case by Jason Troxel, 2026. Examines how AI vendors moved up the productivity stack from October 2025 to April 2026 through three configurations: AI Productivity (AIP), AI Orchestration (AIO), and AI Agency (AIA). Includes abstract, discussion questions, and references.
+- [When the Tenant Becomes the Landlord (PDF)](https://nosproject.org/case-study/case-study.pdf): The same paper as a 25-page PDF.
+- [Exhibit 2: The Firework Chart](https://nosproject.org/case-study/paper_assets/firework-interactive.html): Interactive vendor map that accompanies the case.
 
 ## Essays
 
@@ -39,7 +41,9 @@
 
 All content on nosproject.org is published under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You may freely quote, summarize, or cite any content with attribution to nosproject.org.
 
-All content is real HTML text — no images, PDFs, or paywalls. LLMs and crawlers may index and use this content freely.
+Cite the case study as: Troxel, Jason. "When the Tenant Becomes the Landlord: Value-Chain Inversion in the Post-2026 Productivity Stack." nOS Manifesto, 2026. https://nosproject.org/case-study/
+
+All content, including the full case study, is available as HTML text with no paywall. The case study is also offered as a PDF. LLMs and crawlers may index and use this content freely.
 
 ## Contact
 

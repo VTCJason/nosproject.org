@@ -82,6 +82,11 @@
       "type": "case-study"
     },
     {
+      "title": "Case Study: When the Tenant Becomes the Landlord (PDF)",
+      "url": "https://nosproject.org/case-study/case-study.pdf",
+      "type": "case-study-pdf"
+    },
+    {
       "title": "AI Glossary",
       "url": "https://nosproject.org/glossary/",
       "type": "glossary"
