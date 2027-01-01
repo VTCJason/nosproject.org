@@ -4,10 +4,12 @@ Preprocess case study markdown for pandoc → xelatex → PDF build.
 Reads IMMUTABLE source; writes clean pandoc-compatible markdown to /tmp/case-study-pandoc.md.
 """
 import re, sys
+from pathlib import Path
 
-SRC = "/home/mocha/projects/nosmanifesto-site/source-material/case-study/when_tenant_becomes_landlord_paper.md"
+ROOT = Path(__file__).resolve().parent.parent
+SRC = str(ROOT / "source-material/case-study/when_tenant_becomes_landlord_paper.md")
 OUT = "/tmp/case-study-pandoc.md"
-IMG_BASE = "/home/mocha/projects/nosmanifesto-site/public/case-study"
+IMG_BASE = str(ROOT / "public/case-study")
 
 
 def latex_escape(text):
@@ -107,6 +109,17 @@ def main():
         after_abstract = re.sub(r'^.*?(?=\n\n\n)', '', raw, count=1, flags=re.DOTALL)
 
     body = after_abstract
+
+    # ── 2b. Drop drafting notes that are not part of the paper ────────────────
+    # The same two notes are left out of the web page by build-case-study-web.py.
+    # The build stops if either one can no longer be found.
+    for label, pattern in (
+        ("proposal tag", r'<div class="proposal-tag">.*?</div>\s*'),
+        ("verification note", r'<div class="verification-block">.*?</div>\s*'),
+    ):
+        body, n = re.subn(pattern, '', body, flags=re.DOTALL)
+        if n != 1:
+            sys.exit(f"Expected one {label} in the source, found {n}. Check the source.")
 
     # ── 3. Upgrade ### 6. / ### 7. / ### 8. (top-level sections) to ## ────────
     body = re.sub(r'^### (6\.|7\.|8\.)', r'## \1', body, flags=re.MULTILINE)
